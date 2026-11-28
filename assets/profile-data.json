@@ -1,7 +1,7 @@
 {
   "contributions": 2203,
   "followers": 13,
-  "generated": "2026-11-28 10:50 UTC",
+  "generated": "2026-11-28 20:50 UTC",
   "issues": 6,
   "languages": {
     "Astro": 79269,
@@ -13,7 +13,7 @@
     "Go": 7346122,
     "Go Template": 53039,
     "HCL": 53144,
-    "HTML": 1573427,
+    "HTML": 1573464,
     "JavaScript": 16527488,
     "Liquid": 30753,
     "Makefile": 1381,
@@ -34,6 +34,6 @@
   "prs": 34,
   "repos": 30,
   "schema_version": 1,
-  "stars": 391,
+  "stars": 394,
   "user": "kael-odin"
 }
