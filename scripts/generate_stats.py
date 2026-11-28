@@ -83,8 +83,12 @@ def api(path: str, token: str | None = None, attempts: int = 4) -> object:
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
                 return json.load(resp)
-        except urllib.error.HTTPError:
-            raise  # A real HTTP status is not a transient TLS/DNS reset.
+        except urllib.error.HTTPError as exc:
+            if exc.code < 500:
+                raise  # 4xx is a deterministic client/status response; 5xx is retried.
+            last = exc
+            if attempt < attempts - 1:
+                time.sleep(1.5 * (attempt + 1))
         except (OSError, json.JSONDecodeError) as exc:
             last = exc
             if attempt < attempts - 1:

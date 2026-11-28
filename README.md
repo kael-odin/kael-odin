@@ -82,7 +82,11 @@
 
 <br>
 
-- **[Heimdall](https://github.com/kael-odin/heimdall)** — 网页镜像、站点图谱、可维护重建与还原度验证。
+- **[Heimdall](https://github.com/kael-odin/heimdall)** — 网页镜像、全站 3D 星图、多视口还原度验证与 AI 可维护代码重建工作台。
+- **[Starwave 星潮](https://github.com/kael-odin/starwave)** — 中文优先的 GitHub 与开源动态站：编辑精选、仓库档案与可解释星榜。
+- **[Claude Desktop 汉化守卫](https://github.com/kael-odin/claude-zh-guard)** — 抗官方升级、可自愈的 Windows MSIX Claude Desktop 中文汉化管理器。
+- **[TU102 22G 张量解锁实录](https://github.com/kael-odin/tu102-22g-unlock-notes)** — RTX 2080 Ti 22G Windows / UEFI pre-OS 注入解锁 FP16 张量半速（95.87 TFLOPS 实测）。
+- **[中文逻辑谬误分析 Skill](https://github.com/kael-odin/logic-fallacy-audit)** — 260 条结构化谬误知识，重建隐藏前提、核验原文证据并控制误报。
 - **[OpenWorker 中文版](https://github.com/kael-odin/openworker)** — 追踪上游、本地优先的中文任务型 AI；基于上游项目维护。
 - **[Amadeus Agent](https://github.com/kael-odin/Amadeus-Agent)** — 单文件智能体工作台，零构建、浏览器本地存储。
 - **[free-for-dev 中文版](https://github.com/kael-odin/free-for-dev-zh/)** — 免费开发者服务导航、增量翻译与大陆可用性标注。
