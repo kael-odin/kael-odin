@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-labelledby="langs-title langs-desc">
   <title id="langs-title">Repository languages</title>
-  <desc id="langs-desc">Measured public repo language bytes — not skill levels. Up to 40 of the largest public repositories are sampled; unavailable responses are excluded. Segments follow the language list in reading order. TypeScript: 20,663,489 bytes (32.1%); JavaScript: 16,541,110 bytes (25.7%); Python: 15,026,131 bytes (23.3%); Go: 7,346,122 bytes (11.4%); HTML: 1,581,171 bytes (2.5%); CSS: 1,065,784 bytes (1.7%); Other: 2,171,777 bytes (3.4%). Denominator: all 64,395,584 sampled bytes. Percentages are rounded.</desc>
+  <desc id="langs-desc">Measured public repo language bytes — not skill levels. Up to 40 of the largest public repositories are sampled; unavailable responses are excluded. Segments follow the language list in reading order. TypeScript: 20,663,489 bytes (32.1%); JavaScript: 16,541,110 bytes (25.7%); Python: 15,026,131 bytes (23.3%); Go: 7,346,122 bytes (11.4%); HTML: 1,579,196 bytes (2.5%); CSS: 1,065,784 bytes (1.7%); Other: 2,171,777 bytes (3.4%). Denominator: all 64,393,609 sampled bytes. Percentages are rounded.</desc>
   <style>
     text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #242423; }
     .title { font-family: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif; font-size: 26px; }
@@ -18,25 +18,25 @@
   <text class="title" x="40" y="35">Repository languages</text>
 <text class="meta" x="40" y="79">Measured public repo language bytes — not skill levels.</text>
 <text class="meta" x="1160" y="35" text-anchor="end">26 languages · public repo sample</text>
-<rect class="language-segment" x="40.000000" y="99" width="359.389670" height="14" fill="#986232" data-bytes="20663489"><title>TypeScript: 20,663,489 bytes · 32.1%</title></rect>
-<rect class="language-segment" x="399.389670" y="99" width="287.691206" height="14" fill="#986232" data-bytes="16541110"><title>JavaScript: 16,541,110 bytes · 25.7%</title></rect>
-<rect class="language-segment" x="687.080876" y="99" width="261.341938" height="14" fill="#986232" data-bytes="15026131"><title>Python: 15,026,131 bytes · 23.3%</title></rect>
-<rect class="language-segment" x="948.422814" y="99" width="127.767405" height="14" fill="#986232" data-bytes="7346122"><title>Go: 7,346,122 bytes · 11.4%</title></rect>
-<rect class="language-segment" x="1076.190218" y="99" width="27.500512" height="14" fill="#986232" data-bytes="1581171"><title>HTML: 1,581,171 bytes · 2.5%</title></rect>
-<rect class="language-segment" x="1103.690730" y="99" width="18.536645" height="14" fill="#986232" data-bytes="1065784"><title>CSS: 1,065,784 bytes · 1.7%</title></rect>
-<rect class="language-segment" x="1122.227375" y="99" width="37.772625" height="14" fill="#986232" data-bytes="2171777"><title>Other: 2,171,777 bytes · 3.4%</title></rect>
-<path d="M399.389670 99v14" stroke="#f5f2ec" stroke-width="2"/>
-<path d="M687.080876 99v14" stroke="#f5f2ec" stroke-width="2"/>
-<path d="M948.422814 99v14" stroke="#f5f2ec" stroke-width="2"/>
-<path d="M1076.190218 99v14" stroke="#f5f2ec" stroke-width="2"/>
-<path d="M1103.690730 99v14" stroke="#f5f2ec" stroke-width="2"/>
-<path d="M1122.227375 99v14" stroke="#f5f2ec" stroke-width="2"/>
-<g><title>TypeScript: 20,663,489 of 64,395,584 sampled bytes</title><text class="language" x="40" y="149">TypeScript</text><text class="share" x="40" y="183">32.1%</text></g>
-<g><title>JavaScript: 16,541,110 of 64,395,584 sampled bytes</title><text class="language" x="328" y="149">JavaScript</text><text class="share" x="328" y="183">25.7%</text></g>
-<g><title>Python: 15,026,131 of 64,395,584 sampled bytes</title><text class="language" x="616" y="149">Python</text><text class="share" x="616" y="183">23.3%</text></g>
-<g><title>Go: 7,346,122 of 64,395,584 sampled bytes</title><text class="language" x="904" y="149">Go</text><text class="share" x="904" y="183">11.4%</text></g>
-<g><title>HTML: 1,581,171 of 64,395,584 sampled bytes</title><text class="language" x="40" y="233">HTML</text><text class="share" x="40" y="267">2.5%</text></g>
-<g><title>CSS: 1,065,784 of 64,395,584 sampled bytes</title><text class="language" x="328" y="233">CSS</text><text class="share" x="328" y="267">1.7%</text></g>
-<g><title>Other: 2,171,777 of 64,395,584 sampled bytes</title><text class="language" x="616" y="233">Other</text><text class="share" x="616" y="267">3.4%</text></g>
-<text class="meta" x="40" y="309">64,395,584 bytes measured · segments follow the list, left to right</text>
+<rect class="language-segment" x="40.000000" y="99" width="359.400693" height="14" fill="#986232" data-bytes="20663489"><title>TypeScript: 20,663,489 bytes · 32.1%</title></rect>
+<rect class="language-segment" x="399.400693" y="99" width="287.700029" height="14" fill="#986232" data-bytes="16541110"><title>JavaScript: 16,541,110 bytes · 25.7%</title></rect>
+<rect class="language-segment" x="687.100722" y="99" width="261.349954" height="14" fill="#986232" data-bytes="15026131"><title>Python: 15,026,131 bytes · 23.3%</title></rect>
+<rect class="language-segment" x="948.450676" y="99" width="127.771323" height="14" fill="#986232" data-bytes="7346122"><title>Go: 7,346,122 bytes · 11.4%</title></rect>
+<rect class="language-segment" x="1076.221999" y="99" width="27.467004" height="14" fill="#986232" data-bytes="1579196"><title>HTML: 1,579,196 bytes · 2.5%</title></rect>
+<rect class="language-segment" x="1103.689003" y="99" width="18.537214" height="14" fill="#986232" data-bytes="1065784"><title>CSS: 1,065,784 bytes · 1.7%</title></rect>
+<rect class="language-segment" x="1122.226217" y="99" width="37.773783" height="14" fill="#986232" data-bytes="2171777"><title>Other: 2,171,777 bytes · 3.4%</title></rect>
+<path d="M399.400693 99v14" stroke="#f5f2ec" stroke-width="2"/>
+<path d="M687.100722 99v14" stroke="#f5f2ec" stroke-width="2"/>
+<path d="M948.450676 99v14" stroke="#f5f2ec" stroke-width="2"/>
+<path d="M1076.221999 99v14" stroke="#f5f2ec" stroke-width="2"/>
+<path d="M1103.689003 99v14" stroke="#f5f2ec" stroke-width="2"/>
+<path d="M1122.226217 99v14" stroke="#f5f2ec" stroke-width="2"/>
+<g><title>TypeScript: 20,663,489 of 64,393,609 sampled bytes</title><text class="language" x="40" y="149">TypeScript</text><text class="share" x="40" y="183">32.1%</text></g>
+<g><title>JavaScript: 16,541,110 of 64,393,609 sampled bytes</title><text class="language" x="328" y="149">JavaScript</text><text class="share" x="328" y="183">25.7%</text></g>
+<g><title>Python: 15,026,131 of 64,393,609 sampled bytes</title><text class="language" x="616" y="149">Python</text><text class="share" x="616" y="183">23.3%</text></g>
+<g><title>Go: 7,346,122 of 64,393,609 sampled bytes</title><text class="language" x="904" y="149">Go</text><text class="share" x="904" y="183">11.4%</text></g>
+<g><title>HTML: 1,579,196 of 64,393,609 sampled bytes</title><text class="language" x="40" y="233">HTML</text><text class="share" x="40" y="267">2.5%</text></g>
+<g><title>CSS: 1,065,784 of 64,393,609 sampled bytes</title><text class="language" x="328" y="233">CSS</text><text class="share" x="328" y="267">1.7%</text></g>
+<g><title>Other: 2,171,777 of 64,393,609 sampled bytes</title><text class="language" x="616" y="233">Other</text><text class="share" x="616" y="267">3.4%</text></g>
+<text class="meta" x="40" y="309">64,393,609 bytes measured · segments follow the list, left to right</text>
 </svg>
