@@ -1,7 +1,7 @@
 {
-  "contributions": 2228,
+  "contributions": 2229,
   "followers": 13,
-  "generated": "2026-12-09 15:26 UTC",
+  "generated": "2026-12-10 17:15 UTC",
   "issues": 6,
   "languages": {
     "Astro": 78347,
@@ -13,7 +13,7 @@
     "Go": 7346122,
     "Go Template": 53032,
     "HCL": 53144,
-    "HTML": 1578703,
+    "HTML": 1577991,
     "JavaScript": 16541110,
     "Liquid": 30753,
     "Makefile": 1381,
@@ -21,7 +21,7 @@
     "PLpgSQL": 84926,
     "Perl": 6200,
     "PowerShell": 14772,
-    "Python": 15259685,
+    "Python": 15271433,
     "R": 28377,
     "Rust": 620086,
     "Shell": 411000,
@@ -34,6 +34,6 @@
   "prs": 34,
   "repos": 30,
   "schema_version": 1,
-  "stars": 466,
+  "stars": 475,
   "user": "kael-odin"
 }
